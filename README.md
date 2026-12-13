@@ -44,6 +44,10 @@ The goal is to cover the kinds of questions that are publicly discussed for well
 - [security-interview-questions](https://github.com/jassics/security-interview-questions): conceptual and scenario question banks
 - [python-for-cybersecurity](https://github.com/jassics/python-for-cybersecurity): Python learning resource for security
 
+## About the author
+
+Built by [Sanjeev Jaiswal](https://sanjeevjaiswal.com), an independent security advisor offering [secure code review](https://sanjeevjaiswal.com/secure-code-review/) and [threat modeling](https://sanjeevjaiswal.com/threat-modeling/) for startups. Connect on [LinkedIn](https://www.linkedin.com/in/jassics/).
+
 ## License
 
 [MIT](LICENSE). The exercises are intentionally vulnerable and come with no warranty; see [SECURITY.md](SECURITY.md).
